@@ -1,0 +1,28 @@
+<!--
+  Sección: Página de inicio
+  - Rol: Mostrar accesos a productos, login y logout.
+  - Estilos: se enlaza a estilos.css y se usa una tarjeta centrada.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Sección: Metadatos y estilos -->
+    <meta charset="UTF-8">
+    <title>Cabeceras Http</title>
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/css/estilos.css">
+</head>
+<body>
+<!-- Sección: Contenedor principal centrado -->
+<div class="contenedor-centro tarjeta sombra suave">
+    <h2 class="titulo-seccion">Manejo de COOKIES Http</h2>
+    <h1 class="titulo-principal">Hola ITQ</h1>
+
+    <!-- Sección: Navegación -->
+    <ul class="lista-enlaces centrado">
+        <li><a class="btn btn-primario" href="productos">Mostrar productos Html</a></li>
+        <li><a class="btn btn-secundario" href="login">login</a></li>
+        <li><a class="btn btn-peligro" href="logout">logout</a></li>
+    </ul>
+</div>
+</body>
+</html>
